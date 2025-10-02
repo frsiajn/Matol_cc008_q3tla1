@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enrollment Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <form id="enrollmentForm" action="output.html" method="GET" onsubmit="return handleSubmit()">
+    <h1>Enrollment Form</h1>
+
+    <label>First Name: <input type="text" name="firstName" id="firstName" required></label>
+    <label>Middle Name: <input type="text" name="middleName" id="middleName" required></label>
+    <label>Last Name: <input type="text" name="lastName" id="lastName" required></label>
+
+    <label>Photo: <input type="file" name="photo" id="photo" accept="image/*"></label>
+    <label>Date of Birth: <input type="date" name="dob" id="dob" required></label>
+    <label>Birth Location: <input type="text" name="birthLocation" id="birthLocation" maxlength="64" required></label>
+
+    <label>Sex/Gender:
+      <input type="radio" name="gender" value="Male" required> Male
+      <input type="radio" name="gender" value="Female"> Female
+    </label>
+
+    <label>Civil Status:
+      <select name="civilStatus" id="civilStatus">
+        <option value="Single">Single</option>
+        <option value="Married">Married</option>
+        <option value="Divorced">Divorced</option>
+      </select>
+    </label>
+
+    <label>Nationality: <input type="text" name="nationality" id="nationality" maxlength="64" required></label>
+    <label>Religion: <input type="text" name="religion" id="religion" maxlength="64" required></label>
+    <label>Contact Number: <input type="number" name="contactNumber" id="contactNumber" maxlength="20" required></label>
+    <label>Email Address: <input type="email" name="email" id="email" required></label>
+    <label>Home Address: <textarea name="homeAddress" id="homeAddress" required></textarea></label>
+
+    <label>Emergency Contact Name: <input type="text" name="emergencyName" id="emergencyName" required></label>
+    <label>Relationship: <input type="text" name="emergencyRelation" id="emergencyRelation" required></label>
+    <label>Emergency Contact Number: <input type="number" name="emergencyNumber" id="emergencyNumber" maxlength="20" required></label>
+
+    <label>Username: <input type="text" name="username" id="username" maxlength="64" required></label>
+    <label>Password: <input type="password" name="password" id="password" maxlength="64" required></label>
+    <label>Confirm Password: <input type="password" name="confirmPassword" id="confirmPassword" maxlength="64" required></label>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

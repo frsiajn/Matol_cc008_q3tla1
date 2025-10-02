@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enrollment Summary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Enrollment Summary</h1>
+  <div id="summary"></div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const summary = document.getElementById("summary");
+
+    const fields = [
+      "firstName", "middleName", "lastName", "dob", "birthLocation", "gender",
+      "civilStatus", "nationality", "religion", "contactNumber", "email",
+      "homeAddress", "emergencyName", "emergencyRelation", "emergencyNumber", "username"
+    ];
+
+    fields.forEach(field => {
+      const value = params.get(field);
+      if (value) {
+        const div = document.createElement("div");
+        div.innerHTML = `<strong>${field.replace(/([A-Z])/g, ' $1')}:</strong> ${value}`;
+        summary.appendChild(div);
+      }
+    });
+  </script>
+</body>
+</html>
